@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Al Barallat — multidisciplinary creative and developer.">
+  <title>Al Barallat — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Fragment+Mono:ital@1&family=Istok+Web:wght@700&display=swap">
+  <link rel="stylesheet" href="project-graph.css">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+  <main>
+    <section class="presentation" aria-labelledby="page-title">
+      <div class="presentation-copy">
+        <h1 id="page-title">Al Barallat</h1>
+        <h2>Multidisciplinary Creative &amp; Developer</h2>
+        <p class="motto"><span aria-hidden="true">“</span>I make ideas visible, interactive and alive.<span aria-hidden="true">”</span></p>
+      </div>
+
+      <div class="presentation-art">
+        <img class="bg-accent" src="content/shapes/bg-accent.svg" alt="" aria-hidden="true">
+        <model-viewer
+          class="await-model"
+          src="content/models/squid_web.glb"
+          alt="Squid anatomic model"
+          preload
+          style="transform: rotate(-47deg);"
+          camera-controls
+          interaction-prompt="none"
+          auto-rotate
+          environment-image="neutral"
+          shadow-intensity="0"
+          exposure="0.5"
+        >
+          <div slot="progress-bar"></div>
+        </model-viewer>
+        <div class="eye-decoration" aria-hidden="true">
+          <svg viewBox="0 0 175 173" fill="none" focusable="false">
+            <mask id="eye-opening" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="43" width="175" height="123">
+              <path d="M0 102.122C0 102.122 15.8858 165.622 86.9429 165.622C158 165.622 175 102.122 175 102.122C175 102.122 159 43.1216 86.9429 43.1216C14.8858 43.1216 0 102.122 0 102.122Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+            </mask>
+            <g mask="url(#eye-opening)">
+              <circle class="eye-pupil" cx="87" cy="103.122" r="36" fill="#41BEC0"/>
+            </g>
+            <path d="M14 129.122C32.824 152.771 57.391 164.653 87.7277 164.653C118.076 164.653 142.633 152.774 161.451 129.122" stroke-width="15" stroke-linecap="round" stroke="#41BEC0"/>
+            <path d="M160.891 83.9348C162.318 85.4346 164.273 86.3189 166.342 86.3997C168.41 86.4806 170.428 85.7515 171.967 84.3676C173.507 82.9837 174.445 81.0541 174.584 78.9888C174.723 76.9236 174.051 74.8857 172.71 73.3083C150 48.0671 121.353 35.3338 87.301 35.3338C53.2485 35.3338 24.602 48.0538 1.89148 73.3083C0.551274 74.8857 -0.120879 76.9236 0.017904 78.9888C0.156687 81.0541 1.09546 82.9837 2.63467 84.3676C4.17388 85.7515 6.19215 86.4806 8.26045 86.3997C10.3287 86.3189 12.284 85.4346 13.7105 83.9348C33.4 62.0723 57.7535 51.2471 87.301 51.2471C116.848 51.2471 141.202 62.0591 160.891 83.9348Z" fill="#41BEC0"/>
+            <path d="M23.327 63.5563C24.4867 65.3186 26.2989 66.5481 28.3651 66.9743C30.4312 67.4004 32.5821 66.9883 34.3444 65.8287C36.1067 64.669 37.3362 62.8568 37.7624 60.7906C38.1885 58.7245 37.7764 56.5736 36.6168 54.8113L14.5158 21.2491C13.3398 19.5266 11.534 18.3352 9.48776 17.9318C7.44151 17.5284 5.31868 17.9452 3.57694 19.0925C1.83519 20.2398 0.614036 22.0255 0.176745 24.0648C-0.260546 26.1041 0.121051 28.2335 1.23927 29.9941L23.3138 63.5563H23.327ZM140.497 65.8353C141.369 66.4114 142.346 66.8099 143.373 67.0078C144.399 67.2058 145.455 67.1993 146.479 66.9889C147.503 66.7784 148.475 66.3681 149.34 65.7813C150.205 65.1946 150.946 64.443 151.521 63.5696L173.516 30.2193C174.125 29.3492 174.554 28.3657 174.777 27.3271C175 26.2884 175.012 25.2156 174.814 24.172C174.615 23.1284 174.209 22.1353 173.62 21.2512C173.031 20.367 172.271 19.6099 171.385 19.0246C170.498 18.4392 169.503 18.0374 168.459 17.843C167.415 17.6485 166.342 17.6654 165.304 17.8925C164.266 18.1196 163.285 18.5524 162.417 19.1654C161.549 19.7783 160.813 20.5589 160.253 21.4611L138.244 54.8246C137.088 56.5826 136.676 58.7273 137.098 60.7888C137.52 62.8503 138.742 64.6603 140.497 65.8221V65.8353ZM66.2968 51.1808C68.3872 50.9163 70.2872 49.8326 71.5791 48.168C72.871 46.5034 73.4493 44.394 73.1868 42.3033L68.7878 6.96556C68.5242 4.87115 67.4394 2.96721 65.7721 1.6726C64.1048 0.377993 61.9914 -0.201248 59.897 0.0623107C57.8026 0.32587 55.8987 1.41064 54.6041 3.07797C53.3095 4.74531 52.7302 6.85864 52.9938 8.95306L57.4193 44.2643C57.5471 45.3018 57.8782 46.3038 58.3937 47.2132C58.9092 48.1225 59.599 48.9212 60.4236 49.5637C61.2482 50.2061 62.1914 50.6796 63.1992 50.9571C64.2069 51.2346 65.2596 51.3106 66.2968 51.1808ZM108.498 51.1808C109.535 51.3106 110.588 51.2346 111.596 50.9571C112.603 50.6796 113.547 50.2061 114.371 49.5637C115.196 48.9212 115.886 48.1225 116.401 47.2132C116.917 46.3038 117.248 45.3018 117.376 44.2643L121.775 8.93981C121.969 6.88342 121.355 4.83214 120.063 3.22033C118.772 1.60852 116.903 0.562727 114.854 0.304407C112.805 0.0460882 110.735 0.595527 109.084 1.83637C107.433 3.07721 106.329 4.91202 106.007 6.9523L101.582 42.3166C101.452 43.3538 101.528 44.4064 101.805 45.4142C102.083 46.422 102.556 47.3651 103.199 48.1897C103.841 49.0143 104.64 49.7041 105.549 50.2196C106.458 50.7351 107.461 51.0663 108.498 51.1941V51.1808Z" fill="#41BEC0"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+
+    
+    <section class="graph-section" aria-labelledby="graph-title">
+      <div class="section-heading">
+        <p>Selected work</p>
+        <h2 id="graph-title">Roles &amp; projects</h2>
+      </div>
+      <div id="chart" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+  <script src="project-graph.js"></script>
+  <script>
+    const presentation = document.querySelector('.presentation');
+    const awaitModel = document.querySelector('.await-model');
+
+    const waitForPresentationModel = () => {
+      if (!awaitModel || awaitModel.loaded) return Promise.resolve();
+
+      return new Promise(resolve => {
+        let timeoutId;
+        const finish = () => {
+          clearTimeout(timeoutId);
+          awaitModel.removeEventListener('load', finish);
+          awaitModel.removeEventListener('error', finish);
+          resolve();
+        };
+
+        awaitModel.addEventListener('load', finish, { once: true });
+        awaitModel.addEventListener('error', finish, { once: true });
+        timeoutId = window.setTimeout(finish, 2000);
+
+        if (awaitModel.loaded) finish();
+      });
+    };
+
+    const revealSection = async section => {
+      if (section === presentation) await waitForPresentationModel();
+      section.classList.add('is-visible');
+    };
+
+    const animatedSections = [
+      presentation,
+      document.querySelector('#chart')
+    ].filter(Boolean);
+
+    if ('IntersectionObserver' in window) {
+      const animationObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && entry.target.offsetHeight > 0) {
+            animationObserver.unobserve(entry.target);
+            revealSection(entry.target);
+          }
+        });
+      });
+
+      animatedSections.forEach(section => animationObserver.observe(section));
+    } else {
+      animatedSections.forEach(revealSection);
+    }
+
+    const eye = document.querySelector('.eye-decoration');
+    const eyePupil = document.querySelector('.eye-pupil');
+
+    window.addEventListener('pointermove', (event) => {
+      const bounds = eye.getBoundingClientRect();
+      let x = ((event.clientX - bounds.left) / bounds.width - 0.5) * 2;
+      let y = ((event.clientY - bounds.top) / bounds.height - 0.5) * 2;
+      const distance = Math.hypot(x, y);
+
+      if (distance > 1) {
+        x /= distance;
+        y /= distance;
+      }
+
+      const pupilX = x * bounds.width * (76 / 175);
+      const pupilY = y * bounds.height * (y < 0 ? 48 : 50.5) / 173;
+
+      eyePupil.style.transform = `translate(${pupilX}px, ${pupilY}px)`;
+    }, { passive: true });
+
+    ProjectGraph('#chart', 'portfoliodata - projects.csv');
+  </script>
+</body>
+</html>
